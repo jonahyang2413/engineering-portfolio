@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#1A1A1A"/>
+  <rect x="36" y="36" width="728" height="428" stroke="#E6E6E6"/>
+  <rect x="52" y="52" width="696" height="396" stroke="#333333"/>
+  <text x="400" y="180" text-anchor="middle" fill="#E6E6E6" font-family="Palatino, serif" font-size="42">Sample</text>
+  <path d="M220 220 H580" stroke="#333333"/>
+  <text x="400" y="270" text-anchor="middle" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">NOT A REAL CERTIFICATE</text>
+  <path d="M180 330 H620 M220 358 H580 M260 386 H540" stroke="#333333"/>
+</svg>

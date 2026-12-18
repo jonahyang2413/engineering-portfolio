@@ -1,0 +1,125 @@
+@media (min-width: 860px) {
+  .menu-toggle {
+    display: none;
+  }
+
+  #theme-toggle {
+    margin-left: 0;
+  }
+
+  .nav-links,
+  .nav-links.is-open {
+    display: flex;
+    position: static;
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+    margin-left: auto;
+    padding: 0;
+    background: transparent;
+    border: 0;
+  }
+
+  .nav-links a {
+    padding: 0.2rem 0;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.9fr);
+    align-items: end;
+  }
+
+  .section-head {
+    grid-template-columns: minmax(0, 1.15fr) minmax(16rem, 0.85fr);
+    align-items: end;
+    gap: 2rem;
+  }
+
+  .entry-toggle {
+    grid-template-columns: 9.5rem minmax(0, 1fr) auto;
+    grid-template-areas:
+      "date id plus"
+      "date summary plus";
+    align-items: start;
+    column-gap: 1.25rem;
+  }
+
+  .entry-date {
+    padding-top: 0.45rem;
+  }
+
+  .plus {
+    margin-top: 0.55rem;
+  }
+
+  .entry-more:not([hidden]) {
+    margin-left: 10.75rem;
+  }
+
+  .gallery {
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 3.25rem 2rem;
+  }
+
+  .gallery > li[data-layout="feature"],
+  .gallery > li[data-layout="wide"],
+  .gallery > li:only-child {
+    grid-column: 1 / -1;
+  }
+
+  .gallery > li[data-layout="feature"] .project,
+  .gallery > li[data-layout="wide"] .project {
+    display: grid;
+    grid-template-columns: 1.35fr 0.75fr;
+    gap: 1.5rem 2rem;
+    align-items: end;
+  }
+
+  .gallery > li[data-layout="wide"] .project {
+    grid-template-columns: 0.8fr 1.2fr;
+  }
+
+  .gallery > li[data-layout="wide"] .project-media {
+    order: 2;
+  }
+
+  .gallery > li[data-layout="feature"] .project-title {
+    font-size: 2.7rem;
+  }
+
+  .credential-groups {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    align-items: start;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.3fr 0.8fr 0.9fr;
+    gap: 2rem;
+    align-items: start;
+  }
+}
+
+@media (max-width: 859px) {
+  .brand {
+    margin-right: 0;
+  }
+
+  #theme-toggle {
+    margin-left: auto;
+  }
+}
+
+@media (max-width: 560px) {
+  h1 {
+    font-size: clamp(2.7rem, 14vw, 3.6rem);
+  }
+
+  .entry-org {
+    font-size: 1.45rem;
+  }
+
+  .science-row {
+    grid-template-columns: 1fr;
+  }
+}

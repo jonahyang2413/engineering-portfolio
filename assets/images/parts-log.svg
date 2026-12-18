@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <rect width="640" height="800" fill="#1A1A1A"/>
+  <path d="M64 120 H576" stroke="#E6E6E6"/>
+  <path d="M64 168 H576 M64 228 H576 M64 288 H576 M64 348 H576 M64 408 H576 M64 468 H576 M64 528 H576" stroke="#333333"/>
+  <path d="M220 96 V552 M360 96 V552" stroke="#333333"/>
+  <text x="80" y="152" fill="#E6E6E6" font-family="Consolas, monospace" font-size="16">PART</text>
+  <text x="240" y="152" fill="#E6E6E6" font-family="Consolas, monospace" font-size="16">QTY</text>
+  <text x="380" y="152" fill="#E6E6E6" font-family="Consolas, monospace" font-size="16">USE</text>
+  <text x="80" y="212" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Sensor</text>
+  <text x="240" y="212" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">02</text>
+  <text x="380" y="212" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Line</text>
+  <text x="80" y="272" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Motor</text>
+  <text x="240" y="272" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">02</text>
+  <text x="380" y="272" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Drive</text>
+  <text x="80" y="332" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Chassis</text>
+  <text x="240" y="332" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">01</text>
+  <text x="380" y="332" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Frame</text>
+  <text x="80" y="392" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Caster</text>
+  <text x="240" y="392" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">01</text>
+  <text x="380" y="392" fill="#8A8A8A" font-family="Consolas, monospace" font-size="16">Balance</text>
+  <text x="48" y="760" fill="#8A8A8A" font-family="Consolas, monospace" font-size="14">SAMPLE  ·  LIST</text>
+</svg>

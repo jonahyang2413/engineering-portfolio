@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 800" fill="none">
+  <rect width="640" height="800" fill="#1A1A1A"/>
+  <path d="M160 250 H480 V520 H160 Z" stroke="#E6E6E6" stroke-width="1.5"/>
+  <path d="M160 360 H132 M160 410 H132" stroke="#E6E6E6" stroke-width="1.5"/>
+  <path d="M132 346 V424" stroke="#E6E6E6"/>
+  <path d="M148 372 V398" stroke="#E6E6E6" stroke-width="2"/>
+  <path d="M250 250 L270 230 L290 270 L310 230 L330 270 L350 250" stroke="#E6E6E6" stroke-width="1.5"/>
+  <path d="M480 360 L520 400 L480 440" stroke="#E6E6E6" stroke-width="1.5"/>
+  <path d="M480 360 H500" stroke="#E6E6E6"/>
+  <path d="M500 400 H470" stroke="#8A8A8A"/>
+  <circle cx="250" cy="520" r="4" fill="#E6E6E6"/>
+  <circle cx="390" cy="250" r="4" fill="#E6E6E6"/>
+  <text x="48" y="760" fill="#8A8A8A" font-family="Consolas, monospace" font-size="14">SAMPLE  ·  CIRCUIT</text>
+</svg>

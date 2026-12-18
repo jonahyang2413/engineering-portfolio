@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Engineering portfolio of Jonah. Placeholder site for projects, experience, and credentials.">
+  <meta name="theme-color" content="#111111">
+  <title>Jonah — Engineering Portfolio</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;600;700&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script>
+    (function () {
+      try {
+        var theme = localStorage.getItem("portfolio-theme");
+        if (theme === "light" || theme === "dark") {
+          document.documentElement.setAttribute("data-theme", theme);
+          var color = theme === "light" ? "#F2F2F2" : "#111111";
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute("content", color);
+        }
+      } catch (error) {
+        /* Storage can be blocked. The default theme still applies. */
+      }
+    })();
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#about">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#top">Jonah</a>
+      <ul id="nav-links" class="nav-links">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#credentials">Credentials</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" class="nav-control" aria-label="Switch to light mode">Light</button>
+      <button type="button" id="menu-toggle" class="nav-control menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section" aria-labelledby="about-title">
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <p class="label">About</p>
+          <h1 id="about-title">Curiosity drives creation.</h1>
+          <p class="lede">I'm a high school student interested in engineering, computer science, and the process of turning ideas into functional projects. I enjoy experimenting with technology, solving problems, and building things that combine creativity with technical thinking.</p>
+
+          <ul class="interests">
+            <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-engineering">Engineering</button></li>
+            <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-cs">Computer Science</button></li>
+            <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-science">Science and Mathematics</button></li>
+            <li><button type="button" class="interest" id="interest-piano" aria-expanded="false" aria-controls="panel-piano piano">Piano and Music</button></li>
+          </ul>
+
+          <div class="interest-stage">
+            <div id="panel-engineering" class="interest-panel" hidden>
+              <p>Structures, mechanisms, and the constraints that decide whether a design holds.</p>
+            </div>
+            <div id="panel-cs" class="interest-panel" hidden>
+              <p>Programs, data, and the logic that sits under an interface.</p>
+            </div>
+            <div id="panel-science" class="interest-panel" hidden>
+              <div class="science-row">
+                <svg class="atom" viewBox="0 0 80 80" aria-hidden="true">
+                  <g fill="none" stroke="currentColor" stroke-width="1">
+                    <ellipse cx="40" cy="40" rx="30" ry="12"></ellipse>
+                    <ellipse cx="40" cy="40" rx="30" ry="12" transform="rotate(60 40 40)"></ellipse>
+                    <ellipse cx="40" cy="40" rx="30" ry="12" transform="rotate(120 40 40)"></ellipse>
+                  </g>
+                  <circle cx="40" cy="40" r="3" fill="currentColor"></circle>
+                </svg>
+                <div>
+                  <div class="elements" role="group" aria-label="Selected elements">
+                    <button type="button" class="element" aria-pressed="false" data-fact="Silicon, atomic number 14. A semiconductor used in chips and many sensors.">
+                      <span class="num">14</span><span class="sym">Si</span>
+                    </button>
+                    <button type="button" class="element" aria-pressed="false" data-fact="Copper, atomic number 29. A conductor used in wire and circuit-board traces.">
+                      <span class="num">29</span><span class="sym">Cu</span>
+                    </button>
+                    <button type="button" class="element" aria-pressed="false" data-fact="Iron, atomic number 26. The main metal in steel and a common structural material.">
+                      <span class="num">26</span><span class="sym">Fe</span>
+                    </button>
+                    <button type="button" class="element" aria-pressed="false" data-fact="Carbon, atomic number 6. Central to organic chemistry and to carbon-fiber composites.">
+                      <span class="num">6</span><span class="sym">C</span>
+                    </button>
+                  </div>
+                  <p id="element-note">Four elements that show up in real builds. Select one.</p>
+                </div>
+              </div>
+              <p class="hint">Select the figure and press E for another identity. Move across the plate to change the sine curve.</p>
+            </div>
+            <div id="panel-piano" class="interest-panel" hidden>
+              <p>One octave of generated tones sits at the bottom of the page. No recording is used.</p>
+            </div>
+          </div>
+        </div>
+
+        <figure class="plate">
+          <svg id="graph" viewBox="0 0 480 560" tabindex="0" role="group" aria-label="Interactive graph. Move left or right to change the coefficient of the sine curve. Press E for Euler's identity.">
+            <rect width="480" height="560" fill="var(--bg-2)"></rect>
+            <g class="grid" stroke="currentColor" fill="none" stroke-width="1">
+              <line x1="48" y1="48" x2="48" y2="500"></line>
+              <line x1="146" y1="48" x2="146" y2="500"></line>
+              <line x1="244" y1="48" x2="244" y2="500"></line>
+              <line x1="342" y1="48" x2="342" y2="500"></line>
+              <line x1="440" y1="48" x2="440" y2="500"></line>
+              <line x1="36" y1="80" x2="452" y2="80"></line>
+              <line x1="36" y1="175" x2="452" y2="175"></line>
+              <line x1="36" y1="270" x2="452" y2="270"></line>
+              <line x1="36" y1="365" x2="452" y2="365"></line>
+              <line x1="36" y1="460" x2="452" y2="460"></line>
+            </g>
+            <g stroke="currentColor" fill="none" stroke-width="1.4">
+              <line x1="40" y1="270" x2="452" y2="270"></line>
+              <line x1="244" y1="40" x2="244" y2="500"></line>
+            </g>
+            <polyline id="curve" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" points="48,270 97,120 146,270 195,420 244,270 293,120 342,270 391,420 440,270"></polyline>
+            <circle id="euler-mark" cx="244" cy="270" r="86" fill="none" stroke="currentColor" stroke-width="1.4" hidden></circle>
+            <text id="equation" x="40" y="534" fill="currentColor" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14">y = sin(1.00x)</text>
+          </svg>
+          <figcaption class="plate-caption">
+            <span class="label">Figure 01</span>
+          </figcaption>
+          <p id="equation-live" class="visually-hidden" aria-live="polite"></p>
+        </figure>
+      </div>
+    </section>
+
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="label">Experience</p>
+            <h2 id="experience-title">Practice outside the classroom.</h2>
+          </div>
+          <p class="section-intro">Sample entries for the layout. Replace them with clubs, roles, and dates that are actually yours.</p>
+        </div>
+        <div id="experience-list" class="entries"></div>
+        <noscript><p class="section-intro">Enable JavaScript to read the sample experience entries.</p></noscript>
+      </div>
+    </section>
+
+    <section id="projects" class="section" aria-labelledby="projects-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="label">Projects</p>
+            <h2 id="projects-title">Work you can open and inspect.</h2>
+          </div>
+          <p class="section-intro">Digital programs and physical builds. Every case study on this page is a sample.</p>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" class="filter" data-filter="all" aria-pressed="true">All projects</button>
+          <button type="button" class="filter" data-filter="digital" aria-pressed="false">Digital</button>
+          <button type="button" class="filter" data-filter="physical" aria-pressed="false">Physical</button>
+        </div>
+        <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
+        <ul id="project-gallery" class="gallery"></ul>
+        <noscript><p class="section-intro">Enable JavaScript to open the sample projects.</p></noscript>
+      </div>
+    </section>
+
+    <section id="credentials" class="section" aria-labelledby="credentials-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="label">Credentials</p>
+            <h2 id="credentials-title">Study, scores, and recognition.</h2>
+          </div>
+          <p class="section-intro">Three kinds of record. Nothing in this section is a real score, certificate, or award.</p>
+        </div>
+        <div id="credential-groups" class="credential-groups"></div>
+        <noscript><p class="section-intro">Enable JavaScript to read the sample credentials.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div>
+        <p class="label">Jonah</p>
+        <p class="closing">Designed, built, and continuously improved.</p>
+      </div>
+      <div class="footer-contact">
+        <p class="label">Contact</p>
+        <ul class="contact-list">
+          <li><a href="mailto:you@example.com">you@example.com</a></li>
+          <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        </ul>
+        <p class="hint">Placeholder contact links. Point them at your own profiles.</p>
+      </div>
+      <div class="footer-resume">
+        <p class="label">Resume</p>
+        <div class="resume-actions">
+          <a class="button" href="assets/documents/resume-placeholder.pdf" download>Download resume</a>
+          <a class="text-link" href="assets/documents/resume-placeholder.pdf" target="_blank" rel="noopener noreferrer">View in browser</a>
+        </div>
+        <p class="hint">The PDF is a placeholder file, not a finished resume.</p>
+      </div>
+    </div>
+    <div class="wrap footer-base">
+      <p>© <span id="year">2026</span> Jonah</p>
+      <button type="button" id="quiet-note" class="quiet-note" aria-expanded="false" aria-controls="quiet-note-text" aria-label="Quiet note">※</button>
+      <a href="#top">Back to top</a>
+    </div>
+    <div class="wrap">
+      <p id="quiet-note-text" class="quiet-note-text" hidden>The next scene is the thing you have not built yet.</p>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="project-dialog" aria-labelledby="project-dialog-title">
+    <div class="modal-bar">
+      <button type="button" class="modal-close" data-close>Close</button>
+    </div>
+    <article id="project-dialog-body" class="case"></article>
+  </dialog>
+
+  <dialog class="modal modal-narrow" id="credential-dialog" aria-labelledby="credential-dialog-title">
+    <div class="modal-bar">
+      <button type="button" class="modal-close" data-close>Close</button>
+    </div>
+    <article id="credential-dialog-body" class="case"></article>
+  </dialog>
+
+  <div class="piano" id="piano" hidden>
+    <div class="piano-bar">
+      <p><span class="label">Piano</span> One octave. Tones are generated in the browser.</p>
+      <button type="button" id="piano-close" class="modal-close">Close</button>
+    </div>
+    <div class="keyboard-scroll">
+      <div class="keyboard" role="group" aria-label="Piano keyboard">
+        <div class="white-keys">
+          <button type="button" class="key white" data-freq="261.63" aria-label="C">C</button>
+          <button type="button" class="key white" data-freq="293.66" aria-label="D">D</button>
+          <button type="button" class="key white" data-freq="329.63" aria-label="E">E</button>
+          <button type="button" class="key white" data-freq="349.23" aria-label="F">F</button>
+          <button type="button" class="key white" data-freq="392.00" aria-label="G">G</button>
+          <button type="button" class="key white" data-freq="440.00" aria-label="A">A</button>
+          <button type="button" class="key white" data-freq="493.88" aria-label="B">B</button>
+          <button type="button" class="key white" data-freq="523.25" aria-label="C5">C</button>
+        </div>
+        <div class="black-keys">
+          <button type="button" class="key black" style="--pos: 0" data-freq="277.18" aria-label="C sharp">C♯</button>
+          <button type="button" class="key black" style="--pos: 1" data-freq="311.13" aria-label="D sharp">D♯</button>
+          <button type="button" class="key black" style="--pos: 3" data-freq="369.99" aria-label="F sharp">F♯</button>
+          <button type="button" class="key black" style="--pos: 4" data-freq="415.30" aria-label="G sharp">G♯</button>
+          <button type="button" class="key black" style="--pos: 5" data-freq="466.16" aria-label="A sharp">A♯</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/interactions.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
