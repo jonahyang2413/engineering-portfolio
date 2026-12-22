@@ -64,10 +64,26 @@
 
           <div class="interest-stage">
             <div id="panel-engineering" class="interest-panel" hidden>
-              <p>Structures, mechanisms, and the constraints that decide whether a design holds.</p>
+              <div class="engineering-row">
+                <div class="gears-container">
+                  <div class="gear-rotate"></div>
+                  <div class="gear-rotate-left"></div>
+                </div>
+                <p>Structures, mechanisms, and the constraints that decide whether a design holds.</p>
+              </div>
             </div>
             <div id="panel-cs" class="interest-panel" hidden>
-              <p>Programs, data, and the logic that sits under an interface.</p>
+              <code>
+                const button = document.getElementById("computer-science");
+                const csPanelDiv = document.getElementById("panel-cs");
+                <br><br>
+                button.addEventListener("click", function() {
+                  <div style="margin-left: 4ch;">
+                  csPanelDiv.style.display = "block";<br>
+                  csPanelDiv.textContent = <strong style="color: var(--text);">"Programs, data, and the logic that sits under an interface."</strong>;
+                  </div>
+                });
+              </code>
             </div>
             <div id="panel-web" class="interest-panel" hidden>
               <p class="codepen" data-theme-id="-2" data-height="200" data-pen-title="Engineering Portfolio" data-version="2" data-default-tab="html,result" data-slug-hash="jEmgEpP" data-user="Jonah-Yang" style="height: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">

@@ -126,4 +126,8 @@
   .modeling-row {
     grid-template-columns: 1fr;
   }
+
+  .engineering-row {
+    grid-template-columns: 1fr;
+  }
 }
