@@ -10,7 +10,7 @@
   --header: 4.25rem;
   --display: "El Messiri", "Palatino Linotype", Palatino, serif;
   --body: "Nunito Sans", "Segoe UI", sans-serif;
-  --mono: "IBM Plex Mono", Consolas, ui-monospace, monospace;
+  --mono: "Space Mono", Consolas, ui-monospace, monospace;
   --measure: 38rem;
 }
 
@@ -135,7 +135,7 @@ a {
 .label {
   font-family: var(--mono);
   font-size: 0.72rem;
-  font-weight: 500;
+  font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--muted);
