@@ -122,4 +122,8 @@
   .science-row {
     grid-template-columns: 1fr;
   }
+  
+  .modeling-row {
+    grid-template-columns: 1fr;
+  }
 }

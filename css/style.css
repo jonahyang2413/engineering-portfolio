@@ -301,6 +301,10 @@ main {
   align-items: start;
 }
 
+.hero-copy {
+  align-self: flex-start;
+}
+
 .plate svg {
   width: 100%;
   height: auto;

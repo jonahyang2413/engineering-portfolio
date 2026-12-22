@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Engineering portfolio of Jonah Yang. Placeholder site for projects, experience, and credentials.">
+  <meta name="description" content="Engineering portfolio of Jonah Yang.>
   <meta name="theme-color" content="#111111">
   <title>Jonah Yang — Engineering Portfolio</title>
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
@@ -50,14 +50,15 @@
     <section id="about" class="section" aria-labelledby="about-title">
       <div class="wrap hero">
         <div class="hero-copy">
-          <p class="label">About</p>
-          <h1 id="about-title">Curiosity drives creation.</h1>
-          <p class="lede">I'm a high school student interested in engineering, computer science, and the process of turning ideas into functional projects. I enjoy experimenting with technology, solving problems, and building things that combine creativity with technical thinking.</p>
+          <h1 id="about-title">Jonah Yang</h1>
+          <p class="lede">Amateur electrical engineer, competitive programmer, website developer, 3D modeler, and musician. I enjoy experimenting with technology, solving problems, and building things that combine creativity with technical thinking.</p>
 
           <ul class="interests">
             <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-engineering">Engineering</button></li>
             <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-cs">Computer Science</button></li>
+            <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-web">Website Development</button></li>
             <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-science">Science and Mathematics</button></li>
+            <li><button type="button" class="interest" aria-expanded="false" aria-controls="panel-modeling">3D Modeling</button></li>
             <li><button type="button" class="interest" id="interest-piano" aria-expanded="false" aria-controls="panel-piano piano">Piano and Music</button></li>
           </ul>
 
@@ -67,6 +68,13 @@
             </div>
             <div id="panel-cs" class="interest-panel" hidden>
               <p>Programs, data, and the logic that sits under an interface.</p>
+            </div>
+            <div id="panel-web" class="interest-panel" hidden>
+              <p class="codepen" data-theme-id="-2" data-height="200" data-pen-title="Engineering Portfolio" data-version="2" data-default-tab="html,result" data-slug-hash="jEmgEpP" data-user="Jonah-Yang" style="height: 300px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border: 2px solid; margin: 1em 0; padding: 1em;">
+                <span>See the Pen <a href="https://codepen.io/editor/Jonah-Yang/pen/01a29bcd-2358-791b-af0c-7e728914661e">
+                Engineering Portfolio</a> by Jonah Yang (<a href="https://codepen.io/Jonah-Yang">@Jonah-Yang</a>)
+                on <a href="https://codepen.io">CodePen</a>.</span>
+              </p>
             </div>
             <div id="panel-science" class="interest-panel" hidden>
               <div class="science-row">
@@ -96,16 +104,31 @@
                   <p id="element-note">Four elements that show up in real builds. Select one.</p>
                 </div>
               </div>
-              <p class="hint">Select the figure and press E for another identity. Move across the plate to change the sine curve.</p>
+              <p class="hint">Select Figure 01 and press E for another equation. Move across the plate to change the sine curve.</p>
+            </div>
+            <div id="panel-modeling" class="interest-panel" hidden>
+              <div class="modeling-row">
+                <div class="scene">
+                  <div class="cube" id="cube">
+                    <div class="face front"></div>
+                    <div class="face back"></div>
+                    <div class="face right"></div>
+                    <div class="face left"></div>
+                    <div class="face top"></div>
+                    <div class="face bottom"></div>
+                  </div>
+                </div>
+                <p>Modeling a crazy idea and being able to view it before putting it into practice.</p>
+              </div>
             </div>
             <div id="panel-piano" class="interest-panel" hidden>
-              <p>One octave of generated tones sits at the bottom of the page. No recording is used.</p>
+              <p>One octave of generated tones sits at the bottom of the page.</p>
             </div>
           </div>
         </div>
 
         <figure class="plate">
-          <svg id="graph" viewBox="0 0 480 560" tabindex="0" role="group" aria-label="Interactive graph. Move left or right to change the coefficient of the sine curve. Press E for Euler's identity.">
+          <svg id="graph" viewBox="0 0 480 560" tabindex="0" role="group" aria-label="Interactive graph. Move left or right to change the coefficient of the sine curve. Press E for another equation.">
             <rect width="480" height="560" fill="var(--bg-2)"></rect>
             <g class="grid" stroke="currentColor" fill="none" stroke-width="1">
               <line x1="48" y1="48" x2="48" y2="500"></line>
@@ -263,5 +286,6 @@
   <script src="js/projects.js"></script>
   <script src="js/interactions.js"></script>
   <script src="js/main.js"></script>
+  <script async src="https://public.codepenassets.com/embed/index.js"></script>
 </body>
 </html>

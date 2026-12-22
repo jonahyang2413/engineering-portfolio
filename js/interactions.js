@@ -12,7 +12,7 @@
     if (euler) {
       curve.setAttribute("points", "");
       if (eulerMark) eulerMark.hidden = false;
-      equation.textContent = "e^{iπ} + 1 = 0";
+      equation.textContent = "x\u00B2 + y\u00B2 = 1";
     } else {
       if (eulerMark) eulerMark.hidden = true;
       var left = 48;
@@ -195,3 +195,17 @@
     });
   });
 })();
+
+ const cube = document.getElementById('cube');
+
+document.addEventListener('mousemove', (e) => {
+  // Calculate cursor position from -0.5 (left/top) to +0.5 (right/bottom)
+  const xRatio = (e.clientX / window.innerWidth) - 0.5;
+  const yRatio = (e.clientY / window.innerHeight) - 0.5;
+
+  // Multiply by 360 so moving edge-to-edge rotates a full circle
+  const rotateY = xRatio * 360;
+  const rotateX = -yRatio * 360; // Inverted so moving up tilts the top forward
+
+  cube.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+});

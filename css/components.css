@@ -397,6 +397,13 @@ li[data-layout="wide"] .project-media {
   align-items: center;
 }
 
+.modeling-row {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1rem;
+  align-items: center;
+}
+
 .atom {
   width: 4.5rem;
   height: 4.5rem;
@@ -427,6 +434,42 @@ li[data-layout="wide"] .project-media {
     transform: none;
   }
 }
+
+/* 1. Your 100px bounding box */
+.scene {
+  width: 70px;
+  height: 70px;
+  perspective: 210px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 2. Removed @keyframes animation; added a short transition for smoothness */
+.cube {
+  width: 40px;
+  height: 40px;
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 0.1s ease-out;
+}
+
+.face {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  border: 2px solid var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.front  {transform: rotateY(  0deg) translateZ(20px); }
+.back   {transform: rotateY(180deg) translateZ(20px); }
+.right  {transform: rotateY( 90deg) translateZ(20px); }
+.left   {transform: rotateY(-90deg) translateZ(20px); }
+.top    {transform: rotateX( 90deg) translateZ(20px); }
+.bottom {transform: rotateX(-90deg) translateZ(20px); }
 
 .elements {
   display: flex;
