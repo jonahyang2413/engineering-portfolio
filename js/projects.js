@@ -245,60 +245,45 @@
 
   var experience = [
     {
-      id: "scioly",
-      org: "Science Olympiad",
-      role: "Team member",
-      dates: "Year not listed",
-      summary: "Sample. A season of build events and study events. Replace this with the events you actually prepared.",
+      id: "code-academy",
+      org: "Code Academy",
+      role: "Advanced Python Instructor",
+      dates: "2025 - 2026",
+      summary: "Teaching elementary and middle schoolers foundational programming skills in various languages like Python, Java, and C++.",
       responsibilities: [
-        "Keep a materials list for a build event and check it before a practice.",
-        "Rewrite weak answers after a practice test.",
-        "Help set up and pack the event bin."
+        "Led interactive lessons teaching foundational and intermediate coding concepts (loops, conditionals, functions, recursion) to elementary and middle school students.",
+        "Guided code-reviews and live mini-projects so students could have hands-on experience on building programs from scratch."
       ],
-      skills: ["Measurement", "Technical writing", "Practice under a time limit"],
-      accomplishments: "None listed. Add a placement here only if you earned it."
+      skills: ["Python", "Youth Instruction", "Classroom Management"],
+      accomplishments: "Taught over 20 students in Advanced Python alone and over 50 students throughout the entire program."
     },
     {
-      id: "eng-club",
-      org: "Engineering club",
-      role: "Participant",
-      dates: "Year not listed",
-      summary: "Sample. A club slot for sketches, shop time, and critiques. Replace this with the group you attend.",
+      id: "cs-team",
+      org: "Computer Science Team",
+      role: "Officer",
+      dates: "2026 - Present",
+      summary: "Leading the Computer Science Team and teaching them competitive programming concepts.",
       responsibilities: [
-        "Bring a sketch to a meeting and say what constraint shaped it.",
-        "Share a tool or a material the next person will need.",
-        "Note one change to try before the next meeting."
+        "Organizing weekly meetings by working in a team of 4 officers.",
+        "Designing weekly lessons and live problem walkthroughs covering simulation, recursion, prefix-sums, and time & space complexity.",
+        "Preparing team members for programming competitions like USACO and Code Quest. "
       ],
-      skills: ["Sketching", "Giving a short critique", "Planning a next step"],
-      accomplishments: "None listed."
+      skills: ["Competitive Programming", "Python & C++", "Data Structures and Algorithms"],
+      accomplishments: "Leading a team of over 30 members."
     },
     {
-      id: "robot-shop",
-      org: "Robotics workshop",
-      role: "Builder",
-      dates: "Year not listed",
-      summary: "Sample. A workshop slot for a machine you helped wire, assemble, or drive. No competition result is claimed.",
+      id: "jc-scioly",
+      org: "James Clemens Science Olympiad Invitational",
+      role: "Engineering CAD Test Writer",
+      dates: "2026 - Present",
+      summary: "Writing the JC SciOly Invitational test for the Science Olympiad event Engineering CAD.",
       responsibilities: [
-        "Assemble a mechanism and check that it moves through the full range.",
-        "Label wires before they are bundled.",
-        "Write down what failed on the last test."
+        "Designing 3D part and assembly modeling challenges aligned with official SciOly Division C Rules.",
+        "Providing accurate multi-view drawings of each part and assembly.",
+        "Configuring Onshape classes, assignments, and automated grading for tournament scoring."
       ],
-      skills: ["Assembly", "Basic wiring", "Test notes"],
-      accomplishments: "None listed. A scrimmage or award belongs here only when it is real."
-    },
-    {
-      id: "code-practice",
-      org: "Independent programming",
-      role: "Student",
-      dates: "Year not listed",
-      summary: "Sample. Practice outside class: small programs, broken builds, and the notes that explain the fix.",
-      responsibilities: [
-        "Finish a small program that does one job.",
-        "Read the error and change one thing at a time.",
-        "Leave the code clearer than you found it."
-      ],
-      skills: ["Python", "Debugging", "Reading documentation"],
-      accomplishments: "None listed."
+      skills: ["Onshape", "3D CAD Modeling", "Engineering Drawings & GD&T", "Assembly Design"],
+      accomplishments: "None"
     }
   ];
 
@@ -573,7 +558,7 @@
           '<button type="button" class="entry-toggle" aria-expanded="false" aria-controls="more-' + esc(entry.id) + '">' +
             '<span class="entry-date">' + esc(entry.dates) + '</span>' +
             '<span class="entry-id"><span class="entry-org">' + esc(entry.org) + '</span>' +
-            '<span class="entry-role">' + esc(entry.role) + ' · Sample</span></span>' +
+            '<span class="entry-role">' + esc(entry.role) + '</span></span>' +
             '<span class="plus" aria-hidden="true"></span>' +
             '<span class="entry-summary">' + esc(entry.summary) + '</span>' +
           '</button>' +

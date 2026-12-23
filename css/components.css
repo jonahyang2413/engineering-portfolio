@@ -442,8 +442,8 @@ li[data-layout="wide"] .project-media {
 }
 
 .gears-container{
-    width: 100px; 
-    height: 100x;
+    width: 100px;
+    margin: 50px 0;
     font-size: 16px;
     position: relative; 
 }
@@ -487,7 +487,7 @@ li[data-layout="wide"] .project-media {
 .gear-rotate::after, .gear-rotate-left::after {
 	width: 1em;
 	height: 1em;
-	background: var(--text);
+	background: var(--bg);
 	position: absolute;
 	content:"";
 	top: .5em;

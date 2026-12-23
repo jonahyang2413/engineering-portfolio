@@ -50,6 +50,7 @@
     <section id="about" class="section" aria-labelledby="about-title">
       <div class="wrap hero">
         <div class="hero-copy">
+          <div class="label">Class of 2029</div>
           <h1 id="about-title">Jonah Yang</h1>
           <p class="lede">Amateur electrical engineer, competitive programmer, website developer, 3D modeler, and musician. I enjoy experimenting with technology, solving problems, and building things that combine creativity with technical thinking.</p>
 
@@ -74,13 +75,13 @@
             </div>
             <div id="panel-cs" class="interest-panel" hidden>
               <code>
-                const button = document.getElementById("computer-science");
+                const button = document.getElementById("computer-science");<br>
                 const csPanelDiv = document.getElementById("panel-cs");
                 <br><br>
-                button.addEventListener("click", function() {
+                button.addEventListener("click", function() {<br>
                   <div style="margin-left: 4ch;">
                   csPanelDiv.style.display = "block";<br>
-                  csPanelDiv.textContent = <strong style="color: var(--text);">"Programs, data, and the logic that sits under an interface."</strong>;
+                  csPanelDiv.textContent = <strong style="color: var(--text);">"Programs, data, and the logic that sits under an interface."</strong>;<br>
                   </div>
                 });
               </code>
@@ -178,10 +179,8 @@
       <div class="wrap">
         <div class="section-head">
           <div>
-            <p class="label">Experience</p>
-            <h2 id="experience-title">Practice outside the classroom.</h2>
+            <h2 id="experience-title">Experience</h2>
           </div>
-          <p class="section-intro">Sample entries for the layout. Replace them with clubs, roles, and dates that are actually yours.</p>
         </div>
         <div id="experience-list" class="entries"></div>
         <noscript><p class="section-intro">Enable JavaScript to read the sample experience entries.</p></noscript>
