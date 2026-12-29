@@ -3,31 +3,33 @@
 (function () {
   var projects = [
     {
-      id: "field-notes",
-      title: "Field Notes",
-      kind: "digital",
-      category: "Web development",
-      summary: "A one-page lab notebook for writing down a build, a test, and what changed afterward.",
-      tools: ["HTML", "CSS", "JavaScript"],
-      layout: "feature",
-      image: "assets/images/field-notes.svg",
-      alt: "Technical plate of a browser window filled with short notebook lines.",
-      links: [
-        { label: "Live preview sample", href: "https://example.com" },
-        { label: "Repository sample", href: "https://example.com" }
+      id: "ev",
+      title: "Electric Vehicle",
+      kind: "physical",
+      category: "Electrical Engineering",
+      summary: "Designed and developed an electric vehicle for Science Olympiad, using microcontroller programming, motor control, and mechanical design to meet precise movement and competition requirements.",
+      tools: [
+        "Arduino",
+        "C++",
+        "Electronics",
+        "Circuit Design",
+        "Breadboarding"
       ],
+      layout: "feature",
+      image: "assets/images/vehicle.jpg",
+      alt: "Science Olympiad electric vehicle engineering project",
       sections: [
         {
           heading: "Problem",
-          body: "Build notes were scattered across paper, photos, and half-finished files. A test result was hard to match with the change that produced it."
+          body: "Science Olympiad's Electric Vehicle event challenges teams to design and build an autonomous vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point."
         },
         {
           heading: "Goals",
-          body: "Keep one entry readable on a phone at a workbench. Show the date, the change, and the result without asking for an account."
+          body: "Develop a reliable and programmable vehicle capable of precise forward and reverse movement. Prioritize repeatable performance and follow Science Olympiad competition rules."
         },
         {
           heading: "Design and planning",
-          body: "The page is a single column with three fields: setup, change, and observation. The first sketch was a table. A stacked entry was easier to read while holding a part."
+          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
         },
         {
           heading: "Development and implementation",
@@ -507,7 +509,7 @@
                 '<img src="' + esc(project.image) + '" alt="' + esc(project.alt) + '" width="800" height="640" loading="lazy">' +
               '</span>' +
               '<span class="project-copy">' +
-                '<span class="label">Sample · ' + esc(project.kind) + ' · ' + esc(project.category) + '</span>' +
+                '<span class="label">' + esc(project.kind) + ' · ' + esc(project.category) + '</span>' +
                 '<span class="project-title">' + esc(project.title) + '</span>' +
                 '<span class="project-summary">' + esc(project.summary) + '</span>' +
                 '<span class="meta">' + esc(project.tools.join("  ·  ")) + '</span>' +
@@ -535,9 +537,8 @@
       return '<section class="case-section"><h3>' + esc(section.heading) + '</h3><p>' + esc(section.body) + '</p></section>';
     }).join("");
     body.innerHTML =
-      '<p class="label">Sample · ' + esc(project.kind) + ' · ' + esc(project.category) + '</p>' +
+      '<p class="label">' + esc(project.kind) + ' · ' + esc(project.category) + '</p>' +
       '<h2 id="project-dialog-title">' + esc(project.title) + '</h2>' +
-      '<p class="callout">Sample case study for the layout. It is not a record of finished work.</p>' +
       '<p>' + esc(project.summary) + '</p>' +
       '<p class="meta">' + esc(project.tools.join("  ·  ")) + '</p>' +
       (links ? '<div class="case-links">' + links + '</div>' : '') +
