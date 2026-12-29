@@ -24,7 +24,31 @@ In `index.html`, edit the about paragraph, the interest notes, the contact links
 
 In `js/projects.js`, replace the `projects`, `experience`, and `credentialGroups` arrays. Each project is one object. Add a `sections` list only for the parts of the case study you want to show. Set `kind` to `digital` or `physical` so the filters keep working.
 
-Put photographs or drawings in `assets/images` and point each project's `image` field at the file. Keep the word Sample off any entry that is real, including the label built in `renderProjects`.
+Put photographs or drawings in `assets/images`. For one image, point a project's legacy `image` field at the file. For multiple images, add an `images` array. Each entry can be a path string, which uses the project's `alt` text, or an object with its own `src` and `alt`:
+
+```js
+images: [
+  "assets/images/first.jpg",
+  { src: "assets/images/second.jpg", alt: "A close-up of the second prototype" }
+]
+```
+
+The project card uses the first image. The project dialog displays every image in a responsive gallery. Keep the word Sample off any entry that is real, including the label built in `renderProjects`.
+
+Each project can include a `technicalSpecifications` object. Set `listTitle` to `Materials` for a physical build or `Tech Stack` for a digital project, then add bulleted `items`. Add an optional `parameters` array to show a two-column Parameter / Value table:
+
+```js
+technicalSpecifications: {
+  listTitle: "Materials",
+  items: ["Arduino Nano", "N20 motor", "Battery holder"],
+  parameters: [
+    { parameter: "Controller", value: "Arduino Nano" },
+    { parameter: "Power", value: "4 AA batteries" }
+  ]
+}
+```
+
+Omit `parameters` when the project does not need a table.
 
 Replace `assets/documents/resume-placeholder.pdf` with your own PDF and keep the same filename, or update the two resume links in the footer.
 

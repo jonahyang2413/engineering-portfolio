@@ -1,5 +1,8 @@
 /* Placeholder content. Replace these objects with your own records.
-   Sample entries are layout only. They are not real credentials. */
+   Sample entries are layout only. They are not real credentials.
+   A project can use a legacy image string, or an images array containing
+   strings or { src: "...", alt: "..." } objects. The card uses the first
+   image and the dialog shows every image. */
 (function () {
   var projects = [
     {
@@ -16,40 +19,57 @@
         "Breadboarding"
       ],
       layout: "feature",
-      image: "assets/images/vehicle.jpg",
+      images: [
+        {
+          src: "assets/images/vehicle.jpg",
+          alt: "Science Olympiad electric vehicle project"
+        },
+        {
+          src: "assets/images/ev.svg",
+          alt: "Electric vehicle circuit diagram"
+        }
+      ],
       alt: "Science Olympiad electric vehicle engineering project",
+      technicalSpecifications: {
+        listTitle: "Materials",
+        items: [
+          "Arduino Nano microcontroller",
+          "6V HPCB N20 DC Motor with Magnetic Rotary Encoder",
+          "6V HPCB N20 DC Motor",
+          "Pololu DRV8833 Motor Controller",
+          "Pololu S7V8F5 5V Regulator",
+          "4 AA Alkaline Batteries",
+          "Solderless Breadboard"
+        ],
+        parameters: [
+          { parameter: "Vehicle Length", value: "N cm" },
+          { parameter: "Vehicle Width", value: "N cm" },
+          { parameter: "Motor Gear Ratio", value: "100:1" },
+          { parameter: "Motor Max RPM", value: "330" },
+          { parameter: "Wheel Diameter", value: "7.4 cm" },
+          { parameter: "Bottle Pusher Max Width", value: "11 cm" }
+        ]
+      },
       sections: [
         {
-          heading: "Problem",
-          body: "Science Olympiad's Electric Vehicle event challenges teams to design and build an autonomous vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point."
-        },
-        {
           heading: "Goals",
-          body: "Develop a reliable and programmable vehicle capable of precise forward and reverse movement. Prioritize repeatable performance and follow Science Olympiad competition rules."
+          body: "Develop a reliable and programmable vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point all within a target time. Prioritize repeatable performance and follow Science Olympiad competition rules."
         },
         {
-          heading: "Design and planning",
-          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
-        },
-        {
-          heading: "Development and implementation",
-          body: "Static HTML stores the entries so the page can be opened from a folder. A short script filters entries by tag. There is no server and no database. The architecture is one document, one stylesheet, and one script."
+          heading: "Design",
+          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Account for competition restrictions: vehicle size must not exceed 80 cm x 35 cm and the vehicle must be powered by a maximum of 8 AA batteries."
         },
         {
           heading: "Challenges",
-          body: "Long notes pushed the actions off small screens. The fix was to keep the filter row sticky only inside the list, not over the whole page, so the latest entry stayed reachable."
+          body: "1 N20 DC motor was not strong enough to move the vehicle while pushing the water bottle. The fix was to buy 2 motors that sacrificed speed for torque, allowing the vehicle to move.\n\nInsufficient power output to motors with DRV8874 motor controller. The fix was to switch the motor controller to DRV8833.\n\nEncoder Pulses Per Revolution count stayed at 0 instead of counting up or down when the motor turned. The problem was a cold joint between the encoder wire and the Arduino Nano."
         },
         {
           heading: "Testing and results",
-          body: "Sample checks covered an empty list, a long note, and a keyboard-only pass through the filter. The useful result was being able to find the last change without scrolling past every photo."
-        },
-        {
-          heading: "Lessons",
-          body: "A notebook fails if writing an entry takes longer than the test it describes. Fewer fields kept the page in use."
+          body: "None yet."
         },
         {
           heading: "Future improvements",
-          body: "Add a way to attach one photo per entry, and export the notes as a single file you can hand to someone else."
+          body: "Increase motor speed without sacrificing torque by using a larger motor than an N20. Improve encoder accuracy through increased testing and calibration."
         }
       ]
     },
@@ -63,27 +83,36 @@
       layout: "portrait",
       image: "assets/images/orbit-sketch.svg",
       alt: "Technical plate of an ellipse, a focus, and a moving body on a dark field.",
-      links: [{ label: "Repository sample", href: "https://example.com" }],
+      links: [{ label: "Repository sample", href: "https://example.com" },{ label: "Live Demonstration", href: "https://example.com" }],
+      technicalSpecifications: {
+        listTitle: "Tech Stack",
+        items: [
+          "Python",
+          "Canvas drawing",
+          "Numerical integration",
+          "Python lists"
+        ]
+      },
       sections: [
         {
-          heading: "Problem",
-          body: "Textbook orbits look finished. The interesting part is the step where a slightly wrong starting speed turns a closed path into a spiral."
+          heading: "Goals",
+          body: "Develop a reliable and programmable vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point. Prioritize repeatable performance and follow Science Olympiad competition rules."
         },
         {
-          heading: "Development and implementation",
-          body: "Each frame advances position with the current velocity, then updates velocity from the pull toward the origin. The loop is explicit so a single step can be printed and checked. Drawing uses a canvas, and the numbers underneath stay in ordinary Python lists."
+          heading: "Design",
+          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
+        },
+        {
+          heading: "Challenges",
+          body: "Long notes pushed the actions off small screens. The fix was to keep the filter row sticky only inside the list, not over the whole page, so the latest entry stayed reachable."
         },
         {
           heading: "Testing and results",
-          body: "A circular case with the matching speed stays near a constant radius. A slower start falls inward. Energy is not perfectly conserved because the step is simple, and that error is reported beside the plot instead of being hidden."
-        },
-        {
-          heading: "Lessons",
-          body: "A visible error budget matters more than a smoother curve. The coarse method is good enough to learn from and honest about its drift."
+          body: "Sample checks covered an empty list, a long note, and a keyboard-only pass through the filter. The useful result was being able to find the last change without scrolling past every photo."
         },
         {
           heading: "Future improvements",
-          body: "Swap in a smaller step or a better integrator, and compare how fast the reported energy drifts."
+          body: "Add a way to attach one photo per entry, and export the notes as a single file you can hand to someone else."
         }
       ]
     },
@@ -98,26 +127,34 @@
       image: "assets/images/parts-log.svg",
       alt: "Technical plate of a bill of materials table with a few filled rows.",
       links: [{ label: "Repository sample", href: "https://example.com" }],
+      technicalSpecifications: {
+        listTitle: "Tech Stack",
+        items: [
+          "Python",
+          "CSV",
+          "Terminal interface"
+        ]
+      },
       sections: [
         {
-          heading: "Problem",
-          body: "Parts for a class build lived in a cart, a drawer, and a message thread. Nobody could say how many sensors were still free."
-        },
-        {
           heading: "Goals",
-          body: "Answer three questions quickly: what the part is, how many are left, and which machine they belong to."
+          body: "Develop a reliable and programmable vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point. Prioritize repeatable performance and follow Science Olympiad competition rules."
         },
         {
-          heading: "Development and implementation",
-          body: "A CSV file is the source of truth so the list can be edited without a special app. A short script prints low stock and checks that every row has a name, a quantity, and a use. The interface is the terminal on purpose."
+          heading: "Design",
+          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
         },
         {
           heading: "Challenges",
-          body: "People wrote quantities as words. The script rejects a row it cannot read and prints the line number, which is more useful than a silent zero."
+          body: "Long notes pushed the actions off small screens. The fix was to keep the filter row sticky only inside the list, not over the whole page, so the latest entry stayed reachable."
+        },
+        {
+          heading: "Testing and results",
+          body: "Sample checks covered an empty list, a long note, and a keyboard-only pass through the filter. The useful result was being able to find the last change without scrolling past every photo."
         },
         {
           heading: "Future improvements",
-          body: "Add a column for the last person who took a part, still stored in the same plain file."
+          body: "Add a way to attach one photo per entry, and export the notes as a single file you can hand to someone else."
         }
       ]
     },
@@ -132,6 +169,23 @@
       image: "assets/images/line-rover.svg",
       alt: "Top-view technical plate of a small rover with two wheels and a front sensor pair.",
       links: [{ label: "Build notes sample", href: "https://example.com" }],
+      technicalSpecifications: {
+        listTitle: "Materials",
+        items: [
+          "3D-printed chassis",
+          "2 geared motors",
+          "Caster",
+          "2 IR reflectance sensors",
+          "Small microcontroller",
+          "Battery"
+        ],
+        parameters: [
+          { parameter: "Sensors", value: "2 IR reflectance sensors" },
+          { parameter: "Drive", value: "2 geared motors" },
+          { parameter: "Steering", value: "Differential wheel speed" },
+          { parameter: "Chassis", value: "3D printed" }
+        ]
+      },
       sections: [
         {
           heading: "Problem",
@@ -164,82 +218,6 @@
         {
           heading: "Future improvements",
           body: "Record the sensor readings while the rover drives so a missed turn can be explained after the run, not only watched."
-        }
-      ]
-    },
-    {
-      id: "four-bar",
-      title: "Desktop Linkage",
-      kind: "physical",
-      category: "Mechanical engineering",
-      summary: "A four-bar linkage cut to lift a small platform through a short, repeatable arc.",
-      tools: ["Card stock", "Fasteners", "Calipers"],
-      layout: "portrait",
-      image: "assets/images/linkage.svg",
-      alt: "Technical plate of a four-bar linkage with two ground pivots and a coupler.",
-      links: [{ label: "Sketch sample", href: "https://example.com" }],
-      sections: [
-        {
-          heading: "Problem",
-          body: "The platform needed to rise and move forward a short distance, then return to the same rest pose, using one crank."
-        },
-        {
-          heading: "Design and planning",
-          body: "A four-bar was chosen because the path is set by the link lengths. The ground link is the desk edge. The crank is the input. The coupler carries the platform. Lengths were checked on paper so the coupler could pass the top of the arc without locking."
-        },
-        {
-          heading: "Components and materials",
-          body: "Sample build: card links, eyelets at the joints, and a base strip taped to the desk. A later version would move the same lengths into a stiffer material."
-        },
-        {
-          heading: "Testing and results",
-          body: "The crank turned through the planned half-turn without a toggle lock. The platform's rest position repeated closely enough to line up with a pencil mark. A real entry would replace that sentence with a measured offset."
-        },
-        {
-          heading: "Lessons",
-          body: "Joint slop, not link length, was the main source of the miss. Tightening the pivots did more than redrawing the crank."
-        }
-      ]
-    },
-    {
-      id: "light-seeker",
-      title: "Light Seeker",
-      kind: "physical",
-      category: "Electrical engineering",
-      summary: "A small circuit that compares two light sensors and turns a motor toward the brighter side.",
-      tools: ["Photoresistors", "Comparator", "DC motor"],
-      layout: "portrait",
-      image: "assets/images/circuit.svg",
-      alt: "Schematic plate with a battery, a resistor, and a lamp symbol in a simple loop.",
-      links: [{ label: "Schematic sample", href: "https://example.com" }],
-      sections: [
-        {
-          heading: "Problem",
-          body: "A cart with no program had to yaw toward a lamp and ignore ordinary room light."
-        },
-        {
-          heading: "Design and planning",
-          body: "Two photoresistors form a divider. A comparator reads which side is brighter and drives the motor in that direction. A threshold keeps the motor still when the two sides nearly match, so the cart does not chatter under flat light."
-        },
-        {
-          heading: "Components and materials",
-          body: "Sample list: two photoresistors, a comparator, a small DC motor, a battery, and a breadboard. The motor is geared down so the cart creeps instead of spinning past the lamp."
-        },
-        {
-          heading: "Challenges and troubleshooting",
-          body: "The first build ran toward the darker side because the inputs were swapped. A second problem was room light strong enough to saturate both sensors. Shading the sensors from above made the lamp the brightest thing they could see."
-        },
-        {
-          heading: "Testing and results",
-          body: "With the lamp on the left, the cart yawed left and settled. With the lamp moved, it followed. Under even light it stayed put. No angle or current is listed, because this sample was not measured that way."
-        },
-        {
-          heading: "Lessons",
-          body: "The wiring error was obvious only after the behavior was described out loud: it was consistent, and consistently backward."
-        },
-        {
-          heading: "Future improvements",
-          body: "Add a second motor so the cart can travel toward the lamp instead of only turning in place."
         }
       ]
     }
@@ -452,11 +430,59 @@
       .replace(/&/g, "&amp;")
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
+      .replace(/"/g, "&quot;")
+      .replace(/\r\n|\r|\n/g, "<br>");
+  }
+
+  function escAttr(value) {
+    return String(value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/\r\n|\r|\n/g, "&#10;");
   }
 
   function findProject(id) {
     return projects.filter(function (item) { return item.id === id; })[0];
+  }
+
+  function projectImages(project) {
+    var source = Array.isArray(project.images) && project.images.length
+      ? project.images
+      : [project.image];
+    return source.filter(Boolean).map(function (item) {
+      if (typeof item === "string") {
+        return { src: item, alt: project.alt || "" };
+      }
+      return {
+        src: item.src || item.image || "",
+        alt: item.alt || item.imageAlt || project.alt || ""
+      };
+    }).filter(function (item) {
+      return item.src;
+    });
+  }
+
+  function renderTechnicalSpecifications(spec) {
+    if (!spec) return "";
+    var items = (spec.items || []).map(function (item) {
+      return "<li>• " + esc(item) + "</li>";
+    }).join("");
+    var rows = (spec.parameters || []).map(function (row) {
+      return "<tr><td>" + esc(row.parameter) + "</td><td>" + esc(row.value) + "</td></tr>";
+    }).join("");
+    var table = rows
+      ? '<div class="spec-table-wrap"><table class="spec-table"><thead><tr><th scope="col">Parameter</th><th scope="col">Value</th></tr></thead><tbody>' + rows + '</tbody></table></div>'
+      : "";
+    return (
+      '<section class="case-section technical-specifications">' +
+        '<h3>Technical Specifications</h3>' +
+        '<h4>' + esc(spec.listTitle) + '</h4>' +
+        '<ul class="spec-list">' + items + '</ul>' +
+        table +
+      '</section>'
+    );
   }
 
   function findCredential(id) {
@@ -502,11 +528,12 @@
       gallery.innerHTML = '<li class="empty-note">No projects in this filter.</li>';
     } else {
       gallery.innerHTML = visible.map(function (project) {
+        var primaryImage = projectImages(project)[0] || { src: "", alt: "" };
         return (
-          '<li data-layout="' + esc(project.layout) + '">' +
-            '<button type="button" class="project" data-project="' + esc(project.id) + '" data-layout="' + esc(project.layout) + '">' +
+          '<li data-layout="' + escAttr(project.layout) + '">' +
+            '<button type="button" class="project" data-project="' + escAttr(project.id) + '" data-layout="' + escAttr(project.layout) + '">' +
               '<span class="project-media">' +
-                '<img src="' + esc(project.image) + '" alt="' + esc(project.alt) + '" width="800" height="640" loading="lazy">' +
+                '<img src="' + escAttr(primaryImage.src) + '" alt="' + escAttr(primaryImage.alt) + '" width="800" height="640" loading="lazy">' +
               '</span>' +
               '<span class="project-copy">' +
                 '<span class="label">' + esc(project.kind) + ' · ' + esc(project.category) + '</span>' +
@@ -531,10 +558,13 @@
     var body = document.getElementById("project-dialog-body");
     if (!project || !body) return;
     var links = (project.links || []).map(function (link) {
-      return '<a href="' + esc(link.href) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>';
+      return '<a href="' + escAttr(link.href) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>';
     }).join("");
     var sections = project.sections.map(function (section) {
       return '<section class="case-section"><h3>' + esc(section.heading) + '</h3><p>' + esc(section.body) + '</p></section>';
+    }).join("");
+    var figures = projectImages(project).map(function (image) {
+      return '<figure class="case-figure"><img src="' + escAttr(image.src) + '" alt="' + escAttr(image.alt) + '"></figure>';
     }).join("");
     body.innerHTML =
       '<p class="label">' + esc(project.kind) + ' · ' + esc(project.category) + '</p>' +
@@ -542,7 +572,8 @@
       '<p>' + esc(project.summary) + '</p>' +
       '<p class="meta">' + esc(project.tools.join("  ·  ")) + '</p>' +
       (links ? '<div class="case-links">' + links + '</div>' : '') +
-      '<figure class="case-figure"><img src="' + esc(project.image) + '" alt="' + esc(project.alt) + '"></figure>' +
+      (figures ? '<div class="case-gallery">' + figures + '</div>' : '') +
+      renderTechnicalSpecifications(project.technicalSpecifications) +
       sections;
     openDialog(projectDialog);
   }
@@ -556,14 +587,14 @@
       }).join("");
       return (
         '<article class="entry">' +
-          '<button type="button" class="entry-toggle" aria-expanded="false" aria-controls="more-' + esc(entry.id) + '">' +
+          '<button type="button" class="entry-toggle" aria-expanded="false" aria-controls="more-' + escAttr(entry.id) + '">' +
             '<span class="entry-date">' + esc(entry.dates) + '</span>' +
             '<span class="entry-id"><span class="entry-org">' + esc(entry.org) + '</span>' +
             '<span class="entry-role">' + esc(entry.role) + '</span></span>' +
             '<span class="plus" aria-hidden="true"></span>' +
             '<span class="entry-summary">' + esc(entry.summary) + '</span>' +
           '</button>' +
-          '<div class="entry-more" id="more-' + esc(entry.id) + '" hidden>' +
+          '<div class="entry-more" id="more-' + escAttr(entry.id) + '" hidden>' +
             '<div class="detail-block"><p class="label">Responsibilities</p><ul>' + duties + '</ul></div>' +
             '<div class="detail-block"><p class="label">Skills</p><p class="meta">' + esc(entry.skills.join("  ·  ")) + '</p></div>' +
             '<div class="detail-block"><p class="label">Accomplishments</p><p>' + esc(entry.accomplishments) + '</p></div>' +
@@ -579,7 +610,7 @@
     root.innerHTML = credentialGroups.map(function (group) {
       var items = group.items.map(function (item) {
         return (
-          '<button type="button" class="cred" data-credential="' + esc(item.id) + '">' +
+          '<button type="button" class="cred" data-credential="' + escAttr(item.id) + '">' +
             '<span class="label">' + esc(item.kind) + '</span>' +
             '<span class="cred-name">' + esc(item.name) + '</span>' +
             '<span class="cred-org">' + esc(item.org) + '</span>' +
@@ -588,9 +619,9 @@
         );
       }).join("");
       return (
-        '<section aria-labelledby="group-' + esc(group.id) + '">' +
+        '<section aria-labelledby="group-' + escAttr(group.id) + '">' +
           '<p class="label">' + esc(group.label) + '</p>' +
-          '<h3 class="group-title" id="group-' + esc(group.id) + '">' + esc(group.title) + '</h3>' +
+          '<h3 class="group-title" id="group-' + escAttr(group.id) + '">' + esc(group.title) + '</h3>' +
           '<p class="group-note">' + esc(group.note) + '</p>' +
           '<div class="cred-list">' + items + '</div>' +
         '</section>'
@@ -608,10 +639,10 @@
       ? '<div class="detail-block"><p class="label">Skills and topics</p><p class="meta">' + esc(item.skills.join("  ·  ")) + '</p></div>'
       : '';
     var link = item.href
-      ? '<p><a href="' + esc(item.href) + '" target="_blank" rel="noopener noreferrer">' + esc(item.hrefLabel) + '</a></p>'
+      ? '<p><a href="' + escAttr(item.href) + '" target="_blank" rel="noopener noreferrer">' + esc(item.hrefLabel) + '</a></p>'
       : '';
     var figure = item.image
-      ? '<figure class="case-figure"><img src="' + esc(item.image) + '" alt="' + esc(item.imageAlt) + '"></figure>'
+      ? '<figure class="case-figure"><img src="' + escAttr(item.image) + '" alt="' + escAttr(item.imageAlt) + '"></figure>'
       : '';
     body.innerHTML =
       '<p class="label">' + esc(item.kind) + ' · Sample</p>' +
