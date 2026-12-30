@@ -1,8 +1,5 @@
-/* Placeholder content. Replace these objects with your own records.
-   Sample entries are layout only. They are not real credentials.
-   A project can use a legacy image string, or an images array containing
-   strings or { src: "...", alt: "..." } objects. The card uses the first
-   image and the dialog shows every image. */
+/* An images array contains strings or { src: "...", alt: "..." } objects.
+   The card uses the first image and the dialog shows every image. */
 (function () {
   var projects = [
     {
@@ -61,7 +58,7 @@
         },
         {
           heading: "Challenges",
-          body: "1 N20 DC motor was not strong enough to move the vehicle while pushing the water bottle. The fix was to buy 2 motors that sacrificed speed for torque, allowing the vehicle to move.\n\nInsufficient power output to motors with DRV8874 motor controller. The fix was to switch the motor controller to DRV8833.\n\nEncoder Pulses Per Revolution count stayed at 0 instead of counting up or down when the motor turned. The problem was a cold joint between the encoder wire and the Arduino Nano."
+          body: "1 N20 DC motor was not strong enough to move the vehicle while pushing the water bottle. The fix was to use 2 motors that sacrificed speed for torque, allowing the vehicle to move.\n\nInsufficient power output to motors with DRV8874 motor controller. The fix was to switch the motor controller to DRV8833.\n\nEncoder Pulses Per Revolution count stayed at 0 instead of counting up or down when the motor turned. The problem was a cold joint between the encoder wire and the Arduino Nano."
         },
         {
           heading: "Testing and results",
@@ -74,150 +71,140 @@
       ]
     },
     {
-      id: "orbit-sketch",
-      title: "Orbit Sketch",
+      id: "data-science",
+      title: "Predicting College Acceptance",
       kind: "digital",
-      category: "Programming",
-      summary: "A small model of a body moving under a central pull, drawn on a coordinate plane.",
-      tools: ["Python", "Numerical steps"],
-      layout: "portrait",
-      image: "assets/images/orbit-sketch.svg",
-      alt: "Technical plate of an ellipse, a focus, and a moving body on a dark field.",
-      links: [{ label: "Repository sample", href: "https://example.com" },{ label: "Live Demonstration", href: "https://example.com" }],
-      technicalSpecifications: {
-        listTitle: "Tech Stack",
-        items: [
-          "Python",
-          "Canvas drawing",
-          "Numerical integration",
-          "Python lists"
-        ]
-      },
-      sections: [
-        {
-          heading: "Goals",
-          body: "Develop a reliable and programmable vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point. Prioritize repeatable performance and follow Science Olympiad competition rules."
-        },
-        {
-          heading: "Design",
-          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
-        },
-        {
-          heading: "Challenges",
-          body: "Long notes pushed the actions off small screens. The fix was to keep the filter row sticky only inside the list, not over the whole page, so the latest entry stayed reachable."
-        },
-        {
-          heading: "Testing and results",
-          body: "Sample checks covered an empty list, a long note, and a keyboard-only pass through the filter. The useful result was being able to find the last change without scrolling past every photo."
-        },
-        {
-          heading: "Future improvements",
-          body: "Add a way to attach one photo per entry, and export the notes as a single file you can hand to someone else."
-        }
-      ]
-    },
-    {
-      id: "parts-log",
-      title: "Parts Log",
-      kind: "digital",
-      category: "Software",
-      summary: "A bill of materials for a small robot, with quantity, source, and what the part is for.",
-      tools: ["Python", "CSV"],
-      layout: "portrait",
-      image: "assets/images/parts-log.svg",
-      alt: "Technical plate of a bill of materials table with a few filled rows.",
-      links: [{ label: "Repository sample", href: "https://example.com" }],
-      technicalSpecifications: {
-        listTitle: "Tech Stack",
-        items: [
-          "Python",
-          "CSV",
-          "Terminal interface"
-        ]
-      },
-      sections: [
-        {
-          heading: "Goals",
-          body: "Develop a reliable and programmable vehicle that pushes a water bottle a specific distance beyond a designated line, and reverses to stop near a target point. Prioritize repeatable performance and follow Science Olympiad competition rules."
-        },
-        {
-          heading: "Design",
-          body: "Planned a compact vehicle architecture around an Arduino Nano microcontroller, 2 N20 DC motors, a DRV8833 motor driver, and a four-cell AA battery holder. Designed the electrical system to provide controlled motor operation while accounting for mechanical stability, component compatibility, and competition restrictions."
-        },
-        {
-          heading: "Challenges",
-          body: "Long notes pushed the actions off small screens. The fix was to keep the filter row sticky only inside the list, not over the whole page, so the latest entry stayed reachable."
-        },
-        {
-          heading: "Testing and results",
-          body: "Sample checks covered an empty list, a long note, and a keyboard-only pass through the filter. The useful result was being able to find the last change without scrolling past every photo."
-        },
-        {
-          heading: "Future improvements",
-          body: "Add a way to attach one photo per entry, and export the notes as a single file you can hand to someone else."
-        }
-      ]
-    },
-    {
-      id: "line-rover",
-      title: "Line Rover",
-      kind: "physical",
-      category: "Robotics",
-      summary: "A two-wheel rover that follows a dark line using a pair of reflectance sensors.",
-      tools: ["Microcontroller", "IR sensors", "3D-printed chassis"],
+      category: "Data Science & Machine Learning",
+      summary: "A Data Science and Machine Learning project designed to analyze the primary factors that determine college acceptance and to predict if a student will get into a college of their choice.",
+      tools: ["R", "Jupyter Lab","Data Science","Machine Learning"],
       layout: "wide",
-      image: "assets/images/line-rover.svg",
-      alt: "Top-view technical plate of a small rover with two wheels and a front sensor pair.",
-      links: [{ label: "Build notes sample", href: "https://example.com" }],
+      images: [
+        {
+          src: "assets/images/summary.png",
+          alt: "Summary of Predicting College Acceptance Presentation"
+        }
+      ],
+      links: [{ label: "Repository link", href: "https://github.com/jonahyang2413/Data-Science-College-Application-Analysis" }],
       technicalSpecifications: {
-        listTitle: "Materials",
+        listTitle: "Technologies Used",
         items: [
-          "3D-printed chassis",
-          "2 geared motors",
-          "Caster",
-          "2 IR reflectance sensors",
-          "Small microcontroller",
-          "Battery"
-        ],
-        parameters: [
-          { parameter: "Sensors", value: "2 IR reflectance sensors" },
-          { parameter: "Drive", value: "2 geared motors" },
-          { parameter: "Steering", value: "Differential wheel speed" },
-          { parameter: "Chassis", value: "3D printed" }
+          "R 4.6.0",
+          "RStudio",
+          "Jupyter Lab",
         ]
       },
       sections: [
         {
-          heading: "Problem",
-          body: "The rover had to stay on a taped line through a gentle curve without a camera or a pre-planned path."
-        },
-        {
           heading: "Goals",
-          body: "Correct a drift within the width of the tape, and stop when both sensors lose the line instead of driving off the table."
+          body: "Use data analysis to determine the primary factors that affect college acceptance and use machine learning to predict if a student, based on a number of factors, can get into a certain college."
         },
         {
-          heading: "Design and planning",
-          body: "Two driven wheels and a skid point keep the steering simple: slow the wheel on the side that sees the line. The sensor pair sits ahead of the axle so the turn starts before the body has left the tape."
+          heading: "Design",
+          body: "Used R to determine the impact of factors that affect college acceptance and the relationship between individual factors and acceptance, and used Random Forest and Logistic Regression models to predict if a student could get into a certain college."
         },
         {
-          heading: "Components and materials",
-          body: "Sample list: a printed chassis, two geared motors, a caster, two reflectance sensors, a small microcontroller, and a battery held low so the rover does not tip in a turn."
-        },
-        {
-          heading: "Design iterations",
-          body: "The first sensor height read the table as well as the tape. Raising the sensors and adding a short shade around each one made the two readings distinct. A later pass slowed the inside wheel instead of stopping it, which kept the motion from jerking."
+          heading: "Challenges",
+          body: "Underrepresented categories in our dataset skewed the results on way, which affect the predictions. The fix would be to use a larger dataset with equal amounts of data for each category."
         },
         {
           heading: "Testing and results",
-          body: "Sample runs used a straight segment, a wide curve, and a break in the tape. The straight and the curve stayed on the line. At the break, both sensors went light and the motors stopped. No speed number is claimed here; a real entry would list the measured pace and the surface."
-        },
-        {
-          heading: "Lessons",
-          body: "Sensor placement changed the behavior more than another tweak of the speed constants."
+          body: "The Random Forest model had an accuracy of 66%, while the Logistic Regression model had an accuracy of 61%. The rest of the results and the data analysis can be found in the Github Repository."
         },
         {
           heading: "Future improvements",
-          body: "Record the sensor readings while the rover drives so a missed turn can be explained after the run, not only watched."
+          body: "Use a larger dataset with more information for each category."
+        }
+      ]
+    },
+    {
+      id: "ns-north",
+      title: "Next Step North",
+      kind: "digital",
+      category: "Website Development",
+      summary: "A website for student internships, research, shadowing, and volunteer opportunities across Huntsville.",
+      tools: ["HTML/CSS/JS", "React + Vite", "Git & Github"],
+      layout: "",
+      images: [
+        {
+          src: "assets/images/nsnorth.png",
+          alt: "Next Step North logo"
+        }
+      ],
+      links: [{ label: "Live Website", href: "https://nsnorth.org" }],
+      technicalSpecifications: {
+        listTitle: "Tech Stack",
+        items: [
+          "Frontend - React + Vite + Motion",
+          "Data & Auth - Supabase + Supabase Auth",
+          "Backend - Netlify Functions + OpenRouter API + Nodemailer + Netlify Forms",
+          "Tooling - JSX + ESLint + Git & Github",
+          "Hosting - Netlify"
+        ]
+      },
+      sections: [
+        {
+          heading: "Goals",
+          body: "Design and develop a visually appealing website meant to give students opportunities across Huntsville."
+        },
+        {
+          heading: "Design",
+          body: "Used React + Vite for responsive design, and use Motion.js for the intro-animation."
+        },
+        {
+          heading: "Results",
+          body: "We collaborated with various business and organizations to provide students with over 120 opportunities for high-schoolers and college students, with a diverse range fields including engineering, architecture, and health science."
+        }
+      ]
+    },
+    {
+      id: "top",
+      title: "The Odin Project",
+      kind: "digital",
+      category: "Website Development",
+      summary: "An assortment of website projects I made while following The Odin Project's Foundations course.",
+      tools: ["HTML/CSS/JS", "Linux", "Git & Github"],
+      layout: "portrait",
+      images: [
+        {
+          src: "assets/images/top.png",
+          alt: "Science Olympiad electric vehicle project"
+        }
+      ],
+      sections: [
+        {
+          heading: "Odin Recipes",
+          links: [
+            { label: "Github Repository", href: "https://github.com/jonahyang2413/odin-recipes" },
+            { label: "Live Demonstration", href: "https://jonahyang2413.github.io/odin-recipes/index.html" }
+          ]
+        },
+        {
+          heading: "Landing Page",
+          links: [
+            { label: "Github Repository", href: "https://github.com/jonahyang2413/Landing-Page" },
+            { label: "Live Demonstration", href: "https://jonahyang2413.github.io/Landing-Page/" }
+          ]
+        },
+        {
+          heading: "Rock Paper Scissors",
+          links: [
+            { label: "Github Repository", href: "https://github.com/jonahyang2413/Rock-Paper-Scissors" },
+            { label: "Live Demonstration", href: "https://jonahyang2413.github.io/Rock-Paper-Scissors/" }
+          ]
+        },
+        {
+          heading: "Etch-a-sketch",
+          links: [
+            { label: "Github Repository", href: "https://github.com/jonahyang2413/etch-a-sketch" },
+            { label: "Live Demonstration", href: "https://jonahyang2413.github.io/etch-a-sketch/" }
+          ]
+        },
+        {
+          heading: "Calculator",
+          links: [
+            { label: "Github Repository", href: "https://github.com/jonahyang2413/calculator" },
+            { label: "Live Demonstration", href: "https://jonahyang2413.github.io/calculator/" }
+          ]
         }
       ]
     }
@@ -448,16 +435,14 @@
   }
 
   function projectImages(project) {
-    var source = Array.isArray(project.images) && project.images.length
-      ? project.images
-      : [project.image];
+    var source = Array.isArray(project.images) ? project.images : [];
     return source.filter(Boolean).map(function (item) {
       if (typeof item === "string") {
         return { src: item, alt: project.alt || "" };
       }
       return {
-        src: item.src || item.image || "",
-        alt: item.alt || item.imageAlt || project.alt || ""
+        src: item.src || "",
+        alt: item.alt || project.alt || ""
       };
     }).filter(function (item) {
       return item.src;
@@ -561,7 +546,12 @@
       return '<a href="' + escAttr(link.href) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>';
     }).join("");
     var sections = project.sections.map(function (section) {
-      return '<section class="case-section"><h3>' + esc(section.heading) + '</h3><p>' + esc(section.body) + '</p></section>';
+      var body = section.body ? '<p>' + esc(section.body) + '</p>' : "";
+      var sectionLinks = (section.links || []).map(function (link) {
+        return '<a href="' + escAttr(link.href) + '" target="_blank" rel="noopener noreferrer">' + esc(link.label) + '</a>';
+      }).join("");
+      return '<section class="case-section"><h3>' + esc(section.heading) + '</h3>' + body +
+        (sectionLinks ? '<div class="case-links">' + sectionLinks + '</div>' : "") + '</section>';
     }).join("");
     var figures = projectImages(project).map(function (image) {
       return '<figure class="case-figure"><img src="' + escAttr(image.src) + '" alt="' + escAttr(image.alt) + '"></figure>';

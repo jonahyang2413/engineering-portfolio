@@ -24,7 +24,7 @@ In `index.html`, edit the about paragraph, the interest notes, the contact links
 
 In `js/projects.js`, replace the `projects`, `experience`, and `credentialGroups` arrays. Each project is one object. Add a `sections` list only for the parts of the case study you want to show. Set `kind` to `digital` or `physical` so the filters keep working.
 
-Put photographs or drawings in `assets/images`. For one image, point a project's legacy `image` field at the file. For multiple images, add an `images` array. Each entry can be a path string, which uses the project's `alt` text, or an object with its own `src` and `alt`:
+Put photographs or drawings in `assets/images`. Add an `images` array to each project. For one image, use an array with one entry. Each entry can be a path string, which uses the project's `alt` text, or an object with its own `src` and `alt`:
 
 ```js
 images: [
