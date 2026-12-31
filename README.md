@@ -52,6 +52,8 @@ Omit `parameters` when the project does not need a table.
 
 Replace `assets/documents/resume-placeholder.pdf` with your own PDF and keep the same filename, or update the two resume links in the footer.
 
+When adding the resume, uncomment the div with the `footer-resume` class, align the `footer-contact` div text to the left (inline styling), and replace `grid-template-columns: 1.3fr 0.8fr;` with `grid-template-columns: 1.3fr 0.8fr 0.9fr;` in `responsive.css` in the styling for `footer-grid`.
+
 ## Page structure
 
 - About, Experience, Projects, and Credentials are the four sections.

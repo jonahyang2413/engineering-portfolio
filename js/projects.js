@@ -256,149 +256,98 @@
 
   var credentialGroups = [
     {
-      id: "programming",
-      label: "Programming",
-      title: "Python",
-      note: "Course completion and official certification are different. Both rows below are samples.",
+      id: "certifications",
+      title: "Certifications",
+      note: "",
       items: [
         {
-          id: "py-course",
-          name: "Intro to Python",
-          kind: "Course completion",
-          org: "Sample learning provider",
-          date: "Year not listed",
-          skills: ["Syntax", "Functions", "Reading and writing files", "Small programs"],
-          detail: "This row is where a finished course would go. A course-completion record is not the same thing as an official certification.",
-          href: "https://example.com",
-          hrefLabel: "Verification sample",
-          image: "assets/images/certificate-sample.svg",
-          imageAlt: "Placeholder plate that reads Sample. This is not a real certificate."
+          id: "py-cert",
+          name: "IT Specialist - Python",
+          org: "Certiport",
+          date: "2026",
+          skills: ["Python","Python Programming"],
+          detail: "Official Python certification which demonstrates that earners of this badge can recognize, write, and debug Python code that will",
+          href: "https://www.credly.com/badges/0e2b3e86-ed93-4825-beb0-7a68964ce8c0/public_url",
+          hrefLabel: "View certification",
+          image: "assets/images/ITSpecialist.png",
+          imageAlt: "IT Specialist - Python Certificate"
         },
         {
-          id: "py-cert",
-          name: "Python certification",
-          kind: "Official certification",
-          org: "Sample board",
-          date: "Not held",
-          skills: ["The topics of the exam would be listed here"],
-          detail: "No official Python certification is claimed. This row shows where a real credential, its issuer, and a verification link would sit.",
+          id: "uab",
+          name: "UAB Data Science Summer Camp",
+          org: "University of Alabama at Birmingham Department of Mathematics",
+          date: "2026",
+          skills: ["Data Science","Machine Learning","R","RStudio","Jupyter Lab"],
+          detail: "Official certification signifying the completion of UAB's data science summer camp.",
           href: "",
           hrefLabel: "",
-          image: "assets/images/certificate-sample.svg",
-          imageAlt: "Placeholder plate that reads Sample. This is not a real certificate."
+          image: "assets/images/UAB.png",
+          imageAlt: "IT Specialist - Python Certificate"
         }
       ]
     },
     {
       id: "academic",
-      label: "Academic",
-      title: "AP classes and WorkKeys",
-      note: "No score is shown. Add a number only when it is your result.",
+      title: "Academic",
+      note: "",
       items: [
         {
           id: "ap-csa",
-          name: "AP Computer Science A",
-          kind: "Course",
-          org: "Sample school",
-          date: "Year not listed",
-          score: "Not listed",
-          skills: ["Java basics would be listed if this were your course"],
-          detail: "Sample academic row. No grade and no AP exam score is claimed.",
+          name: "AP Computer Science Principles",
+          org: "James Clemens High School",
+          date: "2025 - 2026",
+          score: "5",
+          skills: ["Programming","Data & Systems", "Cybersecurity","Abstraction"],
+          detail: "",
           href: "",
           hrefLabel: "",
           image: "",
           imageAlt: ""
         },
-        {
-          id: "ap-physics",
-          name: "AP Physics 1",
-          kind: "Course",
-          org: "Sample school",
-          date: "Year not listed",
-          score: "Not listed",
-          skills: ["Mechanics topics would be listed if this were your course"],
-          detail: "Sample academic row. No grade and no AP exam score is claimed.",
-          href: "",
-          hrefLabel: "",
-          image: "",
-          imageAlt: ""
-        },
-        {
-          id: "workkeys-math",
-          name: "WorkKeys Applied Math",
-          kind: "Assessment",
-          org: "ACT WorkKeys",
-          date: "Year not listed",
-          score: "Not listed",
-          skills: ["A real entry would name the level you earned"],
-          detail: "Sample assessment row. WorkKeys is an assessment record, not a programming certification. No level is claimed.",
-          href: "",
-          hrefLabel: "",
-          image: "",
-          imageAlt: ""
-        },
-        {
-          id: "workkeys-docs",
-          name: "WorkKeys Workplace Documents",
-          kind: "Assessment",
-          org: "ACT WorkKeys",
-          date: "Year not listed",
-          score: "Not listed",
-          skills: ["A real entry would name the level you earned"],
-          detail: "Sample assessment row. No level is claimed.",
-          href: "",
-          hrefLabel: "",
-          image: "",
-          imageAlt: ""
-        }
       ]
     },
     {
       id: "recognition",
-      label: "Competitions and recognition",
-      title: "Extracurriculars",
-      note: "These are recognitions, not professional certifications. No award is claimed.",
+      title: "Competitions & Recognition",
+      note: "",
       items: [
         {
           id: "scioly-award",
           name: "Science Olympiad",
-          kind: "Recognition",
-          org: "Sample tournament",
-          date: "Year not listed",
-          event: "Event not listed",
-          score: "No award listed",
-          skills: [],
-          detail: "A medal, placing, or invitation would be described here. This sample does not claim one. A competition award is recognition, not a professional certification.",
+          org: "State tournament",
+          date: "2025 - 2026",
+          event: "C",
+          score: "1ˢᵗ in Engineering CAD · 1ˢᵗ Overall",
+          skills: ["Onshape","3D CAD Modeling"],
+          detail: "Designed an Onshape model and assembly based on various provided engineering drawings.",
           href: "",
           hrefLabel: "",
           image: "",
           imageAlt: ""
         },
         {
-          id: "robot-award",
-          name: "Robotics scrimmage",
-          kind: "Recognition",
-          org: "Sample event",
-          date: "Year not listed",
-          event: "Category not listed",
-          score: "No award listed",
-          skills: [],
-          detail: "Use this row for a real scrimmage or competition result. Nothing is claimed in the sample.",
+          id: "acte",
+          name: "ACTE",
+          org: "Alabama Consortium for Technology in Education",
+          date: "2025 - 2026",
+          event: "IV",
+          score: "3ʳᵈ in Fall Competition · 2ⁿᵈ in Spring Competition",
+          skills: ["Python", "Data structures & Algorithms", "Problem Solving", "Debugging", "Time management"],
+          detail: "2 person team competitive programming competition. Used coding skills to solve algorithmic problems within a restricted time frame.",
           href: "",
           hrefLabel: "",
           image: "",
           imageAlt: ""
         },
         {
-          id: "code-award",
-          name: "Programming contest",
-          kind: "Recognition",
-          org: "Sample contest",
-          date: "Year not listed",
-          event: "Division not listed",
-          score: "No award listed",
-          skills: [],
-          detail: "A rank or a problem set would go here only if you competed. This row is a placeholder.",
+          id: "code-quest",
+          name: "Code Quest",
+          org: "Lockheed Martin",
+          date: "2026",
+          event: "Novice",
+          score: "1ˢᵗ",
+          skills: ["Python", "Data structures & Algorithms", "Problem Solving", "Debugging", "Time management"],
+          detail: "3 person team competitive programming competition. Used coding skills to solve algorithmic problems within a restricted time frame.",
           href: "",
           hrefLabel: "",
           image: "",
@@ -601,7 +550,7 @@
       var items = group.items.map(function (item) {
         return (
           '<button type="button" class="cred" data-credential="' + escAttr(item.id) + '">' +
-            '<span class="label">' + esc(item.kind) + '</span>' +
+            '</span>' +
             '<span class="cred-name">' + esc(item.name) + '</span>' +
             '<span class="cred-org">' + esc(item.org) + '</span>' +
             '<span class="cred-date">' + esc(item.date) + '</span>' +
@@ -610,7 +559,7 @@
       }).join("");
       return (
         '<section aria-labelledby="group-' + escAttr(group.id) + '">' +
-          '<p class="label">' + esc(group.label) + '</p>' +
+          '</p>' +
           '<h3 class="group-title" id="group-' + escAttr(group.id) + '">' + esc(group.title) + '</h3>' +
           '<p class="group-note">' + esc(group.note) + '</p>' +
           '<div class="cred-list">' + items + '</div>' +
@@ -623,8 +572,8 @@
     var item = findCredential(id);
     var body = document.getElementById("credential-dialog-body");
     if (!item || !body) return;
-    var score = item.score ? '<p class="meta">Result · ' + esc(item.score) + '</p>' : '';
-    var eventLine = item.event ? '<p class="meta">Event · ' + esc(item.event) + '</p>' : '';
+    var score = item.score ? '<p class="meta">Result: ' + esc(item.score) + '</p>' : '';
+    var eventLine = item.event ? '<p class="meta">Division: ' + esc(item.event) + '</p>' : '';
     var skills = item.skills && item.skills.length
       ? '<div class="detail-block"><p class="label">Skills and topics</p><p class="meta">' + esc(item.skills.join("  ·  ")) + '</p></div>'
       : '';
@@ -635,7 +584,6 @@
       ? '<figure class="case-figure"><img src="' + escAttr(item.image) + '" alt="' + escAttr(item.imageAlt) + '"></figure>'
       : '';
     body.innerHTML =
-      '<p class="label">' + esc(item.kind) + ' · Sample</p>' +
       '<h2 id="credential-dialog-title">' + esc(item.name) + '</h2>' +
       '<p>' + esc(item.org) + '</p>' +
       '<p class="meta">' + esc(item.date) + '</p>' +
